@@ -1,0 +1,21 @@
+! Title: Öffentliche Minecraft-Server (Bedrock)
+! Description: Sperrt öffentliche Minecraft-Server samt Subdomains.
+!   Realms, Welten von Freunden, Xbox-Anmeldung und Marketplace bleiben erreichbar.
+! Format: ABP (||domain^), Pi-hole v6 sperrt damit auch alle Subdomains.
+!
+! Partnerserver ("Featured Servers") in Minecraft Bedrock
+||playhive.com^
+||hivebedrock.network^
+||hivebedrock.cloud^
+||cubecraft.net^
+||lbsg.net^
+||lifeboat.games^
+||galaxite.net^
+||enchanted.gg^
+||inpvp.net^
+||mccisland.net^
+!
+! Weitere öffentliche Server, gesehen auf ipad-familie am 2026-11-27
+||opsucht.net^
+||megasmp.gg^
+||donutshield.net^
